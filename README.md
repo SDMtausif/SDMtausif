@@ -42,13 +42,15 @@ I build web applications and REST APIs, mainly with Laravel and MySQL.
 - Front-End React Developer, Creative IT Institute
 - PHP & Laravel Back-End Developer, Ostad
 
-## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="30"> GitHub Activity
-
 <div align="center">
 
-![Streak](https://streak-stats.demolab.com/?user=SDMtausif&theme=tokyonight&hide_border=true)
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f419/512.gif" width="90" alt="octopus">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f422/512.gif" width="90" alt="turtle">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="90" alt="robot">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f98b/512.gif" width="90" alt="butterfly">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f984/512.gif" width="90" alt="unicorn">
 
-![Snake](https://raw.githubusercontent.com/SDMtausif/SDMtausif/output/snake.svg)
+[![Fun](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!;Let's+build+something+together)](https://git.io/typing-svg)
 
 </div>
 
@@ -56,10 +58,11 @@ I build web applications and REST APIs, mainly with Laravel and MySQL.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](YOUR_LINK)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge)](YOUR_LINK)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sdm-tausif-24450a296)
+![Portfolio](https://img.shields.io/badge/Portfolio-Coming_Soon-8A2BE2?style=for-the-badge)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sdmnd5873@gmail.com)
 
 </div>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
+
