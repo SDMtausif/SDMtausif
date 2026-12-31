@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm SDM 👋
+**Full-Stack Web Developer | PHP · Laravel · Vue.js · React**
 
-<!--
-**SDMtausif/SDMtausif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web applications and REST APIs, mainly with Laravel and MySQL.
 
-Here are some ideas to get you started:
+## Tech Stack
+- **Backend:** PHP, Laravel, MySQL
+- **Frontend:** Vue.js, React, JavaScript, HTML, CSS
+- **Tools:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+| Project | Description | Stack |
+|---|---|---|
+| [DevKit](REPO_LINK) | Developer toolkit with custom hooks and Web Crypto | React |
+| [ChatBox](REPO_LINK) | Chat app with web and mobile clients (in progress) | React Native, Expo |
+
+## Certification
+Front-End React Developer, Creative IT Institute
+
+## Contact
+[LinkedIn](YOUR_LINK) · [Portfolio](YOUR_LINK) · [Email](mailto:YOUR_EMAIL)
